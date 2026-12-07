@@ -1,0 +1,2 @@
+package net.minecraft.world.entity;
+public class Entity { public EntityType<?> getType(){return null;} public java.util.UUID getUUID(){return null;} public net.minecraft.network.chat.Component getName(){return null;} public net.minecraft.network.chat.Component getCustomName(){return null;} public net.minecraft.sounds.SoundSource getSoundSource(){return null;} public double getX(){return 0;} public double getY(){return 0;} public double getZ(){return 0;} }

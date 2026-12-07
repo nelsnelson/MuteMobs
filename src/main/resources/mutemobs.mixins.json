@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "dev.mutemobs.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MinecraftMixin",
+    "ClientLevelMixin",
+    "AbstractSoundInstanceMixin",
+    "MinecartSoundMixin",
+    "SoundEngineMixin",
+    "SoundManagerAccessor",
+    "ClothConfigScreenMixin",
+    "ClothConfigListMixin",
+    "ClothConfigViewportMixin",
+    "ClothConfigScrollMixin",
+    "DropdownBoxEntryMixin",
+    "TextFieldListEntryMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

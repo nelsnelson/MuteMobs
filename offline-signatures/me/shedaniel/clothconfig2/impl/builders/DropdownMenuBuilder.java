@@ -1,0 +1,4 @@
+package me.shedaniel.clothconfig2.impl.builders;
+public class DropdownMenuBuilder<T> { public static class TopCellElementBuilder {public static <T> me.shedaniel.clothconfig2.gui.entries.DropdownBoxEntry.SelectionTopCellElement<T> of(T value,java.util.function.Function<String,T> f){return null;}}
+public static class CellCreatorBuilder {public static <T> me.shedaniel.clothconfig2.gui.entries.DropdownBoxEntry.SelectionCellCreator<T> of(int width,int count){return null;}}
+public DropdownMenuBuilder<T> setSelections(Iterable<T> v){return this;} public DropdownMenuBuilder<T> setSuggestionMode(boolean v){return this;} public DropdownMenuBuilder<T> setDefaultValue(T v){return this;} public DropdownMenuBuilder<T> setSaveConsumer(java.util.function.Consumer<T> c){return this;} public me.shedaniel.clothconfig2.gui.entries.DropdownBoxEntry<T> build(){return null;} }
